@@ -10,7 +10,7 @@ services:
       - key: OWNER_ID
         sync: false
       - key: SUPPORT_USERNAME
-        value: "@suqexo"
+        value: "@afinzon"
       - key: DB_PATH
         value: "/var/data/protivzla.db"
       - key: BROADCAST_DELAY
