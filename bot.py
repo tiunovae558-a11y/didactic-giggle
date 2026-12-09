@@ -24,7 +24,7 @@ from aiogram.types import (
 
 TOKEN = os.getenv("BOT_TOKEN", "")
 OWNER_ID = int(os.getenv("OWNER_ID", "0"))
-SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "@suqexo")
+SUPPORT_USERNAME = os.getenv("SUPPORT_USERNAME", "@afinzon")
 DB_PATH = os.getenv("DB_PATH", "protivzla.db")
 PORT = int(os.getenv("PORT", "10000"))
 
@@ -183,8 +183,8 @@ def main_keyboard():
             ],
             [
                 InlineKeyboardButton(
-                    text="❤️ Избранное",
-                    callback_data="favorites",
+                    text="❤️ Мои деньги",
+                    callback_data="My money",
                 ),
                 InlineKeyboardButton(
                     text="🎁 Награда",
@@ -246,7 +246,7 @@ async def start(message: Message):
     )
 
     await message.answer(
-        "🔥 <b>PROTIVZLA ULTIMATE</b>\n\n"
+        "🔥 <b>afinzon Shop</b>\n\n"
         "Добро пожаловать в магазин!\n"
         "Выбирай нужный раздел в меню ниже.",
         reply_markup=main_keyboard(),
